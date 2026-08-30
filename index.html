@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BORGES - Higienização e Impermeabilização de Estofados</title>
+    
+    <!-- Google Fonts & FontAwesome -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Leaflet CSS (Mapa) -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    
+    <!-- Estilos Personalizados -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========================================== -->
+    <!-- CABECERA Y NAVEGACIÓN (NAVBAR FIX)         -->
+    <!-- ========================================== -->
+    <header class="header">
+        <nav class="container nav-container">
+            <a href="#home" class="logo">
+                <i class="fa-solid fa-sparkles"></i> BORGES <span>Estofados</span>
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Início</a></li>
+                <li><a href="#servicos" class="nav-link">Serviços</a></li>
+                <li><a href="#trabalhos" class="nav-link">Trabalhos</a></li>
+                <li><a href="#contato" class="nav-link">Contato</a></li>
+                <li>
+                    <a href="https://wa.me/5511999999999?text=Olá!%20Gostaria%20de%20um%20orçamento." target="_blank" class="btn btn-primary nav-btn">
+                        <i class="fa-brands fa-whatsapp"></i> Orçamento
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ========================================== -->
+    <!-- SECCIÓN HERO                               -->
+    <!-- ========================================== -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>Renove e Proteja Seus Estofados com Qualidade Profissional</h1>
+            <p>Especialistas em higienização profunda e impermeabilização de sofás, colchões, poltronas e estofados automotivos.</p>
+            <div class="hero-btns">
+                <a href="https://wa.me/5511999999999?text=Olá!%20Gostaria%20de%20solicitar%20um%20orçamento%20gratuito." target="_blank" class="btn btn-primary">
+                    <i class="fa-brands fa-whatsapp"></i> Solicitar Orçamento
+                </a>
+                <a href="#servicos" class="btn btn-secondary">
+                    <i class="fa-solid fa-list-check"></i> Conhecer Serviços
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- SECCIÓN SERVICIOS (4 CARDS ANIMADAS)       -->
+    <!-- ========================================== -->
+    <section id="servicos" class="section servicos">
+        <div class="container">
+            <!-- Título animado mediante Scroll -->
+            <div class="section-header text-center reveal-title">
+                <span class="section-subtitle">O Que Fazemos</span>
+                <h2 class="section-title">Nossos Serviços Especializados</h2>
+            </div>
+
+            <div class="grid-cards">
+                <!-- Card 1 -->
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-couch"></i>
+                    </div>
+                    <h3>Higienização de Sofás</h3>
+                    <p>Limpeza profunda que elimina ácaros, bactérias, sujeiras impregnadas e odores, devolvendo a cor e o frescor original.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-bed"></i>
+                    </div>
+                    <h3>Higienização de Colchões</h3>
+                    <p>Remoção de manchas e microrganismos nocivos à saúde, garantindo noites de sono muito mais saudáveis e tranquilas.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-car-side"></i>
+                    </div>
+                    <h3>Estofados Automotivos</h3>
+                    <p>Higienização completa dos bancos e carpetes do seu veículo, removendo manchas difíceis e renovando o interior.</p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3>Impermeabilização</h3>
+                    <p>Cria uma barreira protetora invisível contra derramamento de líquidos e poeira, aumentando dramaticamente a durabilidade.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- SECCIÓN TRABALHOS FEITOS (ANTES E DEPOIS) -->
+    <!-- ========================================== -->
+    <section id="trabalhos" class="section trabalhos">
+        <div class="container">
+            <!-- Título animado con iluminación Glow -->
+            <div class="section-header text-center reveal-title glow-title">
+                <span class="section-subtitle">Resultados Reais</span>
+                <h2 class="section-title">Trabalhos Feitos (Antes e Depois)</h2>
+                <p>Confira a transformação de alguns dos estofados higienizados pela nossa equipe.</p>
+            </div>
+
+            <!-- Carrusel de Imágenes -->
+            <div class="trabalhos-slider-container">
+                <div class="trabalhos-slider-track" id="sliderTrack">
+                    <div class="trabalhos-slide">
+                        <img src="borges 1.jpg" alt="Antes e Depois Borges 1">
+                    </div>
+                    <div class="trabalhos-slide">
+                        <img src="borges 2.jpg" alt="Antes e Depois Borges 2">
+                    </div>
+                    <div class="trabalhos-slide">
+                        <img src="borges 3.jpg" alt="Antes e Depois Borges 3">
+                    </div>
+                    <div class="trabalhos-slide">
+                        <img src="borges 4.jpg" alt="Antes e Depois Borges 4">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Puntos de navegación del carrusel -->
+            <div class="slider-dots" id="sliderDots">
+                <span class="dot active" data-index="0"></span>
+                <span class="dot" data-index="1"></span>
+                <span class="dot" data-index="2"></span>
+                <span class="dot" data-index="3"></span>
+            </div>
+
+            <!-- Botón de Descarga de Video de Demonstração -->
+            <div class="video-download-container">
+                <a href="borges video.mp4" download="Video-Borges-Higienizacao.mp4" class="btn-download" id="downloadBtn">
+                    <i class="fas fa-download"></i> Baixar Vídeo de Demonstração
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- SECCIÓN CONTACTO Y MAPA                    -->
+    <!-- ========================================== -->
+    <section id="contato" class="section contato">
+        <div class="container">
+            <!-- Encabezado con animación de brillo e iluminación Glow -->
+            <div class="section-header text-center reveal-title glow-contato">
+                <span class="section-subtitle">Fale Conosco</span>
+                <h2 class="section-title">Solicite seu Orçamento Gratuito</h2>
+                <p>Atendimento rápido e personalizado para Itapevi e região.</p>
+            </div>
+
+            <div class="contato-wrapper">
+                <!-- Tarjetas Interactivas de Contacto -->
+                <div class="contato-cards">
+                    <div class="contato-card">
+                        <div class="icon-box">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </div>
+                        <div>
+                            <h4>WhatsApp / Telefone</h4>
+                            <p><a href="https://wa.me/5511999999999?text=Olá!%20Gostaria%20de%20um%20orçamento." target="_blank">(11) 99999-9999</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contato-card">
+                        <div class="icon-box">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div>
+                            <h4>Região de Atendimento</h4>
+                            <p>Itapevi - SP e cidades vizinhas</p>
+                        </div>
+                    </div>
+
+                    <div class="contato-card">
+                        <div class="icon-box">
+                            <i class="fa-regular fa-clock"></i>
+                        </div>
+                        <div>
+                            <h4>Horário de Atendimento</h4>
+                            <p>Segunda a Sábado: 08:00 - 18:00</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card Mapa -->
+                <div class="map-card">
+                    <h3>Área de Cobertura</h3>
+                    <div id="map"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- FOOTER MODERNO                             -->
+    <!-- ========================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Columna 1: Marca y descripción -->
+                <div class="footer-brand">
+                    <a href="#home" class="logo logo-footer">
+                        <i class="fa-solid fa-sparkles"></i> BORGES <span>Estofados</span>
+                    </a>
+                    <p>BORGES Higienização de Estofados — limpeza, cuidado e proteção profissional para sua casa ou veículo.</p>
+                    <div class="footer-social">
+                        <a href="https://wa.me/5511999999999" target="_blank" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="#" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    </div>
+                </div>
+
+                <!-- Columna 2: Navegación -->
+                <div>
+                    <h4 class="footer-title">Navegação</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#servicos">Serviços</a></li>
+                        <li><a href="#trabalhos">Trabalhos</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 3: Especialidades -->
+                <div>
+                    <h4 class="footer-title">Especialidades</h4>
+                    <ul class="footer-links">
+                        <li><a href="#servicos">Sofás e Poltronas</a></li>
+                        <li><a href="#servicos">Colchões</a></li>
+                        <li><a href="#servicos">Higienização Veicular</a></li>
+                        <li><a href="#servicos">Impermeabilização</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 BORGES Higienização de Estofados. Todos os direitos reservados. Atendimento em Itapevi - SP e região.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Leaflet JS (Mapa) -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <!-- Script Principal -->
+    <script src="script.js"></script>
+</body>
+</html>
