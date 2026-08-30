@@ -679,12 +679,14 @@ body {
     }
 }
 
+/* Efecto de brillo de texto en el título principal */
 @keyframes shineTextContato {
     0% { background-position: 0% center; }
     50% { background-position: 100% center; }
     100% { background-position: 0% center; }
 }
 
+/* Animación de desvanecimiento con brillo */
 @keyframes textFadeGlow {
     0% {
         color: var(--gray);
